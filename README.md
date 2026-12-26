@@ -105,7 +105,7 @@ sudo apt install -y \
 ```
 
 ```
-./configure"
+./configure
 make
 make install
 ```
