@@ -9,9 +9,9 @@ Development:<br>
 eclipse (Integrated Development Environment)<br>
 magic (Electronic Development Automation)</p>
 
-##Build
+## Build
 
-#gem5
+### gem5
 
 ```
 sudo apt install -y \
@@ -31,7 +31,7 @@ sudo apt install -y \
 scons build/ALL/gem5.opt
 ```
 
-#qemu
+### qemu
 
 ```
 sudo apt install -y \
@@ -62,7 +62,7 @@ make
 make install
 ```
 
-#eclipse
+### eclipse
 
 ```
 sudo apt install -y \
@@ -84,7 +84,7 @@ sudo apt install -y \
 npm run compile
 ```
 
-#magic
+### magic
 
 ```
 sudo apt install -y \
