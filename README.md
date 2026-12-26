@@ -9,7 +9,7 @@ Development:<br>
 eclipse (Integrated Development Environment)<br>
 magic (Electronic Development Automation)</p>
 
-###Dependencies and Build
+##Build
 
 #gem5
 
