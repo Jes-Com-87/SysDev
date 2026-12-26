@@ -1,0 +1,163 @@
+- 32 bit General Register example.
+```
+32 bit 8 bit 16 bit 8 bit,
+EAX AH AX AL,
+EBX BH BX BL,
+ECX CH CX CL,
+EDX DH DX DL,
+A = Accumulator
+B = Base
+C = Counter
+D = Data
+H = High
+L = Low
+```
+- 32 bit Index and Pointer Registers example.
+```
+32 bit 16 bit,
+ESI SI,
+EDI DI,
+EBP BP,
+ESP SP,
+SI: Source Index.
+DI: Destination Index.
+BP: Base Pointer.
+SP: Stack Pointer.
+```
+```
+E: 32 bit.
+R: 64 bit.
+```
+#### Buses
+- There are Data, Address, and Control Buses.
+- They are Job-Specific High-Speed Wires.
+- They carry Data.
+#### Ports
+- Ports connect outside In/Out Devices.
+#### Mainboard
+- The Mainboards connects all components and a computer together.
+#### Clock
+- A Chip with a Crystal that Vibrates when Electricity is applied.
+- It Oscillates, Physcics.
+- And Generates Pulses.
+- It is the smallest Frequency of a computer.
+- It is measured in Hz.
+- It Syncronizes all Components that require Time for their Operation.
+- There are two types: Real-Time, Software Clocks.
+#### CPU
+- There are three main parts to the Central Processing Unit (CPU): The Control Unit (CU), the
+Arithmetic and Logic Unit (ALU), and the Memory Unit.
+- It's four Main Functions: Input, Processing, Memory, Output.
+#### CU
+- The Control Unit manages computer ressources.
+- It directs the flow of data between the CPU and other Devices.
+- It will configure a CPU to manipulate the data correctly between instructions.
+#### ALU
+- Performs Mathematical Operations: Arithmitic and Logical Computation.
+- Arithmitic handles all numerical operations. +, -, x, /.
+- Logical handles all Logical Operations. AND, OR, NOT, XOR.
+- It has two 8 bit Inputs. A 4 bit OpCode. An 8 bit Output. Overflow, Zero, Negative Flags.
+#### Memory Unit
+- The Memory Unit consists of Registers.
+- There are 8 General Purpose Registers.
+- The Accumultor, Base, Counter, Data Registers.
+- The Base, Stack Pointer Registers.
+- The Source, Destination Index Registers.
+- It also has Flag Registers.
+#### CPU Purpose
+- The CPU's purpose is to execute Programs.
+- Programs are made up of Instructions.
+- The Instruction Cycle has four cycles: Fetch, Decode, Execute, Store.
+- It takes a certain amount of Machine Cycles to execute an Instruction Cycle.
+- Speed depends on the number of Clock Cycles needed to execute an Instruction.
+- A Clock Cycle is the time taken between two Pulses of an Oscillator.
+- A CPU performs a Clock Cycle, Machine Cycle, Instruction Cycle, respectively.
+- Then the Instruction is executed.
+#### Instruction Format
+- 16 bit Instruction Format:
+```
+Prefix, OpCode, Mod-R/M, SIB, Disp, Imm.
+```
+- Required:
+```
+Opcode, Disp, Imm.
+```
+#### Instruction Set
+- A group of commands for a CPU in Machine Language.
+- Can refer to all possible or subset instructions for a CPU.
+#### Language Processing System
+- Process: Pre-Processor, Compiler, Assembler, Linker, Loader, Memory.
+- Pre-Processor: Produces Input for the Compiler.
+- Compiler Phases: Lexical, Syntax, and Semantic Analyzer, Intermediate Code Generator,
+Machine independant Code Optimizer, Code Generator, Machine Dependant Code Optimizer.
+- Assembler: Translates Assembly Language into Machine Code, and creates an Object file.
+- Linker: Links and Merges various Object files to create an Executable.
+- Loader/Memory: Loads Executable files into Memory and executes them.
+#### Programming Languages
+- There are Low Level and High Level Programming.
+- They are used to make Intructions that make up Programs.
+- They are written in Code.
+- Each Programming Language's Intruction Code have their own Syntax.
+- Incorrect Syntax will generate an Error.
+- They guide the rules that guide the Logic of Hardware and Software Design.
+#### Cyber Security
+- Reverse-Engineered Debugging techniques.
+- Ethical Hacking.
+#### Data Structures and Algorithms
+- Data Structures and Algorithms are an important part of Computer Science.
+- Data Structures: Primitive, Non Primitive.
+- Primitive: Numeric, Non Numeric.
+- Non Primitive: Linear, Non Linear.
+- Algorithms: Input, Output, Finiteness, Definiteness, Effectiveness.
+- They help CPUs solve Problems.
+#### Operating System
+- An Operating System is an Interface between User Applications and Hardware.
+- It helps manage the CPU's Input, Processing, Memory, Output.
+- Four of it's Functions: Memory Management, Processor Management, Device Management,
+File Management.
+- It has four Processes: Stack, Heap, Data, Text.
+- It has Scheduling.
+- It has Threads.
+#### Cloud
+- Cloud is a Network.
+- It refers to manipulating, configurating, and accessing Applications online.
+- It offers online data storage, infrastructure and application.
+- Deployment Models: Public, Private, Hybrid, Community.
+- Service Models: Infrastructure, Platform, Software, Identity, and Network as a Service.
+#### Artificial Intelligence
+- We are trying to get CPUs to think like Humans.
+- Types of Intelligence: Linguistic, Musical, Logical, Mathematical, Spatial, Bodily-Kinesthetic,
+Intra-Personal, Interpersonal.
+- It is composed of: Reasoning, Learning, Problem Solving, Perception, Linguistic.
+- Task classification: Formal, Mundane, Expert.
+- Machine Learning is a sub of Artificial Intelligence.
+-------------------------------
+#### Math
+- Theory, Analysis.
+- Set, Field, Space, Structure, Object, Element, Function, Expression, Ring, Group, Symbol,
+Operation, Formula, Solution.
+#### Algebra
+- Elementary, Linear, Abstract, Universal.
+#### Calculus
+- Integral, Differentiation, Inverse.
+- Convergence, Sequence, Series.
+- Normal, Reverse.
+- Limit.
+#### Probability
+- Theoretical, Experimental, Axiomatic.
+- Description, Event, Occurrence.
+- Mean, Deviation, Distribution.
+- 0-1.
+-------------------------------
+#### Discrete Math
+- Sets, Combinatorics, Relations.
+#### Linear Algebra
+- Map, Matrix, Tensors, Vectors, Scalars.
+#### Limit Calculus
+- Continuity, Derivatives, Integrals, Function, Argument, Value.
+#### Axiomatic Probability
+- First, Second, Third.
+-------------------------------
+#### Example with Layers of Abstraction
+- Pseudocode Sorting and Classification Programs from Data Structures and Algorithms for
+Deep Learning of Neural Networks of Artificial Intelligence.
