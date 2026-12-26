@@ -8,3 +8,95 @@ qemu (Full System Emulation)<br>
 Development:<br>
 eclipse (Integrated Development Environment)<br>
 magic (Electronic Development Automation)</p>
+
+###Dependencies and Build
+
+#gem5
+```
+sudo apt install -y \
+    build-essential \
+    git \
+    m4 \
+    scons \
+    zlib1g \
+    zlib1g-dev \
+    python3 \
+    python3-dev \
+    python3-venv \
+    pkg-config
+    ```
+```
+scons build/ALL/gem5.opt
+```
+#qemu
+```
+sudo apt install -y \
+    git \
+    build-essential \
+    gcc \
+    g++ \
+    make \
+    ninja-build \
+    meson \
+    pkg-config \
+    python3 \
+    python3-dev \
+    python3-venv \
+    python3-pip \
+    libglib2.0-dev \
+    libpixman-1-dev \
+    zlib1g-dev \
+    libfdt-dev \
+    flex \
+    bison \
+    gettext \
+    libslirp-dev
+    ```
+```
+make
+make install
+```
+
+#eclipse
+```
+sudo apt install -y \
+    git \
+    curl \
+    wget \
+    build-essential \
+    make \
+    gcc \
+    g++ \
+    python3 \
+    pkg-config \
+    libx11-dev \
+    libxkbfile-dev \
+    libsecret-1-dev
+```
+```
+npm run compile
+```
+
+#magic
+```
+sudo apt install -y \
+    git \
+    build-essential \
+    m4 \
+    python3 \
+    tcsh \
+    csh \
+    libx11-dev \
+    tcl-dev \
+    tk-dev \
+    libcairo2-dev \
+    zlib1g-dev \
+    libglu1-mesa-dev \
+    libgl-dev \
+    mesa-common-dev
+    ```
+    ```
+./configure"
+make
+make install
+```
