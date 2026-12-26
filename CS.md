@@ -1,4 +1,3 @@
-Computer Science (Revised)
 # Computer Science (Revised)
 ### Computer Science
 #### Layers of Abstraction
