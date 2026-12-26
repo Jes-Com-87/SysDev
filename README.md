@@ -12,7 +12,8 @@ magic (Electronic Development Automation)</p>
 ###Dependencies and Build
 
 #gem5
-111
+
+```
 sudo apt install -y \
     build-essential \
     git \
@@ -24,12 +25,14 @@ sudo apt install -y \
     python3-dev \
     python3-venv \
     pkg-config
-    ```
+```
+
 ```
 scons build/ALL/gem5.opt
 ```
 
 #qemu
+
 ```
 sudo apt install -y \
     git \
@@ -52,13 +55,15 @@ sudo apt install -y \
     bison \
     gettext \
     libslirp-dev
-    ```
+```
+
 ```
 make
 make install
 ```
 
 #eclipse
+
 ```
 sudo apt install -y \
     git \
@@ -74,11 +79,13 @@ sudo apt install -y \
     libxkbfile-dev \
     libsecret-1-dev
 ```
+
 ```
 npm run compile
 ```
 
 #magic
+
 ```
 sudo apt install -y \
     git \
@@ -95,8 +102,9 @@ sudo apt install -y \
     libglu1-mesa-dev \
     libgl-dev \
     mesa-common-dev
-    ```
-    ```
+```
+
+```
 ./configure"
 make
 make install
