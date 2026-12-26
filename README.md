@@ -12,7 +12,7 @@ magic (Electronic Development Automation)</p>
 ###Dependencies and Build
 
 #gem5
-```
+111
 sudo apt install -y \
     build-essential \
     git \
@@ -28,6 +28,7 @@ sudo apt install -y \
 ```
 scons build/ALL/gem5.opt
 ```
+
 #qemu
 ```
 sudo apt install -y \
