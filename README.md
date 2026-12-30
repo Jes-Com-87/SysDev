@@ -71,7 +71,7 @@ make install
 qemu [options] [device_options]
 ```
 
-### eclipse
+### theia
 
 ```
 sudo apt install -y \
