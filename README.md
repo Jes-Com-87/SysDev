@@ -31,6 +31,10 @@ sudo apt install -y \
 scons build/ALL/gem5.opt
 ```
 
+```
+gem5 [option] configuration_file [configurations_arguments]
+```
+
 ### qemu
 
 ```
@@ -61,6 +65,10 @@ sudo apt install -y \
 ./configure
 make
 make install
+```
+
+```
+qemu [options] [device_options]
 ```
 
 ### eclipse
