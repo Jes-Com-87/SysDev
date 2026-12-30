@@ -32,7 +32,7 @@ scons build/ALL/gem5.opt
 ```
 
 ```
-gem5 [option] configuration_file [configurations_arguments]
+gem5 [option] configuration_file [configuration_arguments]
 ```
 
 ### qemu
