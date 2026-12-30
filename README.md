@@ -58,6 +58,7 @@ sudo apt install -y \
 ```
 
 ```
+./configure
 make
 make install
 ```
