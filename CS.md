@@ -13,9 +13,9 @@ f`.
 - Integers to the left, Fractionals to the right.
 - Decimal: Has no Value.
 - Binary: [1 = (on, yes, true, high)], or, [0 = (off, no, false, low)]. = `1 bit`.
-- Nibble = `4 bits`.
-- Octal: `8 bits = 1 byte`.
-- `2 bytes (16 bits)` = Word.
+- Nibble = 4 bits.
+- Octal: 8 bits = 1 byte.
+- 2 bytes (16 bits) = Word.
 - Hexadecimal: Prefix = `0x`, Suffix = `h`.
 - Little Endian = Least significant byte first.
 - Big Endian = Most significant byte first.
