@@ -31,13 +31,10 @@ sudo apt install -y \
 scons build/ALL/gem5.opt
 ```
 
-<<<<<<< HEAD
-=======
 ```
 gem5 [option] configuration_file [configuration_arguments]
 ```
 
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 ### qemu
 
 ```
@@ -65,23 +62,17 @@ sudo apt install -y \
 ```
 
 ```
-<<<<<<< HEAD
-=======
 ./configure
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 make
 make install
 ```
 
-<<<<<<< HEAD
 ### eclipse
-=======
 ```
 qemu [options] [device_options]
 ```
 
 ### theia
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 
 ```
 sudo apt install -y \
@@ -124,8 +115,6 @@ sudo apt install -y \
 ```
 
 ```
-<<<<<<< HEAD
-=======
 ./configure
 make
 make install
