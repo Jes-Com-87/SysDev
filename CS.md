@@ -123,7 +123,7 @@ ECX    CH    CX     CL,
 EDX    DH    DX     DL,
 A = Accumulator
 B = Base
-C = Counter
+C = Counterpse
 D = Data
 H = High
 L = Low
@@ -133,7 +133,8 @@ L = Low
 32 bit 16 bit,
 ESI SI,
 EDI DI,
-EBP BP,
+EBP BPpse
+gem5,
 ESP SP,
 ESI    SI,
 EDI    DI,
@@ -143,13 +144,10 @@ SI: Source Index.
 DI: Destination Index.
 BP: Base Pointer.
 SP: Stack Pointer.
-```
-```
 E: 32 bit.
 R: 64 bit.
+```
 
-```
-```
 #### Adders
 - A Half-Adder is a XOR and AND Gate.
 - It has A, B Inputs, and Sum and Carry Outputs.
