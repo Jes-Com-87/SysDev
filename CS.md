@@ -87,14 +87,6 @@ Big Endian: 0xaa55, aa55h.
 - A single wire can carry 1 bit.
 - (1 bit is roughly around 0.6V) (off < 0.6V < on). (Current Control Switch)
 - There are two types of Digital Circuits: Combinational, Sequential.
-#### Adders
-- A Half-Adder is a XOR and AND Gate.
-- It has A, B Inputs, and Sum and Carry Outputs.
-- A Full Adder is two Half-Adders.
-- It has A, B, C Inputs, and Sum, Carry Outputs.
-- An 8 Bit Ripple Carry Adder, starts with a Half-Adder, and chains Full-Adders.
-- Adding Full Adders to an 8 bit with 16 and 32 bit numbers prevents Overflow.
-- There are circuits for Adding, Subtracting, Multiplying, and Division.
 #### Logic Gates
 - They use Boolean Algebra and the Truth Table. (Mainly due to Logic.)
 - They can have Input/Output.
@@ -120,7 +112,8 @@ EDX DH DX DL,
 EAX    AH    AX     AL,
 EBX    BH    BX     BL,
 ECX    CH    CX     CL,
-EDX    DH    DX     DL,
+EDX    DH    DX     DL,pse
+gem5
 A = Accumulator
 B = Base
 C = Counterpse
