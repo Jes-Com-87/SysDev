@@ -66,8 +66,6 @@ sudo apt install -y \
 make
 make install
 ```
-
-### eclipse
 ```
 qemu [options] [device_options]
 ```
@@ -119,4 +117,3 @@ sudo apt install -y \
 make
 make install
 ```
->>>>>>> 46d53e09915673797263598b64db34ea75912624
