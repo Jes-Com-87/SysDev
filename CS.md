@@ -2,11 +2,8 @@
 ### Computer Science
 #### Layers of Abstraction
 #### Number Systems
-<<<<<<< HEAD
 - Number Systems: Decimal = `0-9`, Binary = `0, 1`, Octal = `0-8`, Hexidecimal = `1-9` and `a-
-=======
 - Number Systems: Decimal = `0-9`, Binary = `0, 1`, Octal = `0-8`, Hexadecimal = `1-9` and `a-
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 f`.
 - There are Conversions for each pair.
 - Each Number System has a: Radix, Base, Weight.
@@ -16,17 +13,14 @@ f`.
 - The Power of is the number of the Position.
 - Integers to the left, Fractionals to the right.
 - Decimal: Has no Value.
-<<<<<<< HEAD
 - Binary: [1 = (on, yes, true, high)], or, [0 = (off, no, false, low)]. = `1 bit`.
 - Nibble = `4 bits`.
 - Octal: `8 bits = 1 byte`.
 - `2 bytes (16 bits)` = Word.
-=======
 - Binary: [1 = (on, yes, true, high)], or, [0 = (off, no, false, low)]. = 1 bit.
 - Nibble = 4 bits.
 - Octal: 8 bits = 1 byte.
 - 2 bytes (16 bits) = Word.
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 - Hexadecimal: Prefix = `0x`, Suffix = `h`.
 - Little Endian = Least significant byte first.
 - Big Endian = Most significant byte first.
@@ -66,7 +60,6 @@ Dec. Bin. Hex.
 13  1101  d
 14  1110  e
 15  1111  f
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 ```
 ```
 16 bit (4 bytes):
@@ -112,7 +105,6 @@ Big Endian: 0xaa55, aa55h.
 - A single wire can carry 1 bit.
 - (1 bit is roughly around 0.6V) (off < 0.6V < on). (Current Control Switch)
 - There are two types of Digital Circuits: Combinational, Sequential.
-<<<<<<< HEAD
 #### Adders
 - A Half-Adder is a XOR and AND Gate.
 - It has A, B Inputs, and Sum and Carry Outputs.
@@ -121,10 +113,7 @@ Big Endian: 0xaa55, aa55h.
 - An 8 Bit Ripple Carry Adder, starts with a Half-Adder, and chains Full-Adders.
 - Adding Full Adders to an 8 bit with 16 and 32 bit numbers prevents Overflow.
 - There are circuits for Adding, Subtracting, Multiplying, and Division.
-#### Digital Circuits wih Logic Gates
-=======
 #### Logic Gates
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 - They use Boolean Algebra and the Truth Table. (Mainly due to Logic.)
 - They can have Input/Output.
 - They can have Read/Write capabilities.
@@ -141,7 +130,6 @@ Big Endian: 0xaa55, aa55h.
 - 32 bit General Register example.
 ```
 32 bit 8 bit 16 bit 8 bit,
-<<<<<<< HEAD
 EAX AH AX AL,
 EBX BH BX BL,
 ECX CH CX CL,
@@ -151,7 +139,6 @@ EAX    AH    AX     AL,
 EBX    BH    BX     BL,
 ECX    CH    CX     CL,
 EDX    DH    DX     DL,
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 A = Accumulator
 B = Base
 C = Counter
@@ -162,17 +149,14 @@ L = Low
 - 32 bit Index and Pointer Registers example.
 ```
 32 bit 16 bit,
-<<<<<<< HEAD
 ESI SI,
 EDI DI,
 EBP BP,
 ESP SP,
-=======
 ESI    SI,
 EDI    DI,
 EBP    BP,
 ESP    SP,
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 SI: Source Index.
 DI: Destination Index.
 BP: Base Pointer.
@@ -181,10 +165,8 @@ SP: Stack Pointer.
 ```
 E: 32 bit.
 R: 64 bit.
-<<<<<<< HEAD
 
 ```
-=======
 ```
 #### Adders
 - A Half-Adder is a XOR and AND Gate.
@@ -194,8 +176,6 @@ R: 64 bit.
 - An 8 Bit Ripple Carry Adder, starts with a Half-Adder, and chains Full-Adders.
 - Adding Full Adders to an 8 bit with 16 and 32 bit numbers prevents Overflow.
 - There are circuits for Adding, Subtracting, Multiplying, and Division.
-
->>>>>>> 46d53e09915673797263598b64db34ea75912624
 #### Buses
 - There are Data, Address, and Control Buses.
 - They are Job-Specific High-Speed Wires.
