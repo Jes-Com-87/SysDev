@@ -26,7 +26,6 @@ f`.
 - Big Endian = Most significant byte first.
 ```
 Dec. Bin. Hex.
-<<<<<<< HEAD
 0 0 0
 1 1 1
 2 10 2
@@ -43,23 +42,6 @@ Dec. Bin. Hex.
 13 1101 d
 14 1110 e
 15 1111 f
-=======
-0    0    0
-1    1    1
-2    10   2
-3    11   3
-4    100  4
-5   101  5
-6   110  6
-7   111   7
-8   1000  8
-9   1001  9
-10  1010  a
-11  1011  b
-12  1100  c
-13  1101  d
-14  1110  e
-15  1111  f
 ```
 ```
 16 bit (4 bytes):
@@ -309,7 +291,3 @@ Operation, Formula, Solution.
 #### Example with Layers of Abstraction
 - Pseudocode Sorting and Classification Programs from Data Structures and Algorithms for
 Deep Learning of Neural Networks of Artificial Intelligence.
-<<<<<<< HEAD
-
-=======
->>>>>>> 46d53e09915673797263598b64db34ea75912624
